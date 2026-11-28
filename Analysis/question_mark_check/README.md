@@ -1,6 +1,6 @@
 # Question-mark check on the Explorations gap
 
-A classifier-independent robustness check for the paper.
+This folder contains the analysis from aa classifier-independent robustness check for the paper.
 
 ## Why
 
@@ -9,9 +9,9 @@ The EPITOME classifiers read only the first 64 tokens of a reply, and GPT-5's re
 the end of a reply, the classifier would miss them and the Explorations gap would be partly
 a truncation artifact.
 
-This script counts question marks on the **full, untruncated** text and asks whether the
-real-vs-AI gap in question-asking still holds, and how many questions sit beyond the
-truncation point.
+The script in this folder counts question marks on the **full, untruncated** text and 
+asks whether the real-vs-AI gap in question-asking still holds, and how many questions 
+sit beyond the truncation point.
 
 ## Result
 
@@ -45,11 +45,11 @@ The gap is not a truncation artifact. Full output is in `results.txt`.
 
 ## Caveats
 
-- The cutoff is approximated in words (45 words for 64 RoBERTa tokens); no tokenizer is used.
+- The cutoff is approximated in words (45 words for 64 RoBERTa tokens). No tokenizer is used.
 - The odds ratios are marginal weighted ratios, not the paper's within-thread,
   length-adjusted estimates, so the two sets of numbers are comparable in direction and
   ordering but not in exact size.
-- A question mark is a crude proxy for an Exploration: it catches rhetorical questions and
+- A question mark is a obviously crude proxy for an Exploration. It catches rhetorical questions and
   misses indirect probes.
 
 ## Running
